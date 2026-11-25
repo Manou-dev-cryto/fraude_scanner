@@ -1,0 +1,23 @@
+[
+  {
+    "id": "course_law",
+    "title": "Droit Commercial Togolais & Contrats OHADA",
+    "subject": "Droit & Gestion",
+    "summary": "Principes du statut de commerçant, actes de commerce, obligations comptables et formalités au RCCM de Lomé selon l'Acte Uniforme OHADA.",
+    "content": "COURS : DROIT COMMERCIAL ET DES AFFAIRES AU TOGO (RÉGIME OHADA)\n\nChapitre 1 : Le Statut de Commerçant\nSelon l'Acte Uniforme OHADA portant sur le Droit Commercial Général, est commerçant celui qui fait de l'accomplissement d'actes de commerce par nature sa profession habituelle. Au Togo, l'exercice du commerce exige la capacité juridique (majorité à 18 ans, absence d'interdiction légale ou judiciaire).\n\nChapitre 2 : Les Obligations Professionnelles\n1. L'immatriculation au Registre du Commerce et du Crédit Mobilier (RCCM) auprès du CFE (Centre de Formalités des Entreprises) de Lomé dans le premier mois d'activité.\n2. La tenue de livres comptables obligatoires : Livre-journal, Grand-livre et Livre d'inventaire, conservés pendant au moins 10 ans.\n3. L'ouverture d'un compte bancaire ou d'un compte professionnel Mobile Money déclaré.\n\nChapitre 3 : Le Bail Commercial et le Fonds de Commerce\nLe fonds de commerce comprend la clientèle, l'achalandage, le nom commercial, l'enseigne et le droit au bail. Le renouvellement du bail commercial est un droit protégé après 2 années consécutives d'exploitation régulière dans les locaux."
+  },
+  {
+    "id": "course_cyber",
+    "title": "Cybersécurité & Hygiène Numérique Mobile Money",
+    "subject": "Informatique & Sécurité",
+    "summary": "Mécanismes de protection des transactions financières mobiles, ingénierie sociale (vishing, phishing, smishing), et législation togolaise.",
+    "content": "COURS : SÉCURITÉ DES SYSTÈMES FINANCIERS MOBILES ET DÉFENSE CONTRE LA FRAUDE\n\nModule 1 : Vecteurs d'Attaque Mobile Money\n1. Le Smishing (SMS Phishing) : SMS d'usurpation d'identité d'un opérateur (T-Money ou Moov Money) simulant un faux virement ou un blocage de compte.\n2. Le Vishing (Voice Phishing) : Appel téléphonique paniquant la victime pour lui faire composer une commande USSD de transfert ou lui soutirer son code PIN.\n3. Le SIM Swap : Usurpation d'identité auprès de l'opérateur pour rééditer la carte SIM de la victime et intercepter les SMS d'authentification.\n\nModule 2 : Principes de Défense et Règles d'Or\n- Confidentialité absolue du code secret PIN (4 chiffres). Aucun agent de Togocom ou Moov n'a le droit de vous le demander.\n- Règle de vérification du solde : Ne jamais faire confiance à un SMS entrant seul. Toujours composer le menu USSD officiel (*145# pour T-Money, *155# pour Moov Money) pour vérifier son solde réel.\n- En cas de faux dépôt prétendu par un tiers inconnu : exiger que la réclamation passe par le service client officiel (888 ou 8000), ne jamais renvoyer de fonds soi-même de façon impulsive."
+  },
+  {
+    "id": "course_algo",
+    "title": "Algorithmique & Structures de Données",
+    "subject": "Génie Logiciel",
+    "summary": "Complexité temporelle, algorithmes de tri, arbres binaires et tables de hachage.",
+    "content": "COURS : ALGORITHMES ET STRUCTURES DE DONNÉES\n\n1. Notions de Complexité Algorithmique\nLa complexité temporelle s'exprime avec la notation Grand O (Big-O). Exemple : Recherche séquentielle O(n), Recherche binaire / dichotomique O(log n), Tri rapide (QuickSort) O(n log n) en moyenne.\n\n2. Les Structures Linéaires et Dynamiques\n- Tableaux : accès direct en O(1), redimensionnement coûteux O(n).\n- Listes chaînées : insertion rapide en O(1) si le pointeur est connu, parcours en O(n).\n- Tables de hachage : association clé-valeur avec recherche en O(1) amorti, gestion des collisions par chaînage ou adressage ouvert.\n\n3. Les Arbres Binaires de Recherche (ABR)\nUn arbre binaire où chaque nœud possède au maximum 2 fils. Pour tout nœud, les valeurs du sous-arbre gauche sont strictement inférieures et les valeurs du sous-arbre droit supérieures. Hauteur équilibrée garantie par les arbres AVL ou Rouge-Noir."
+  }
+]

@@ -1,0 +1,570 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-bleu-nuit: #14243a;
+    --color-vert-canard: #0f766e;
+    --color-or-doux: #d6a84f;
+    --color-fond-clair: #f5f7fa;
+    --color-rouge-prudent: #a63d40;
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background:
+      radial-gradient(ellipse at 50% -20%, rgb(29 86 166 / 22%), transparent 58%),
+      #080d18;
+    color: #e6edf8;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #55a0ff;
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    color: #fff;
+    background: #1768db;
+  }
+}
+
+#root > div {
+  background: transparent !important;
+}
+
+#root > div > header.sticky {
+  background: rgb(7 12 23 / 92%) !important;
+  border-color: rgb(72 112 172 / 24%) !important;
+  box-shadow: 0 8px 30px rgb(0 0 0 / 22%);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+#root > div > header.sticky > div {
+  min-height: 72px;
+}
+
+#root > div > header.sticky h1 {
+  letter-spacing: -0.035em;
+}
+
+#root > div > header.sticky h1 span,
+#root > div > header.sticky button.bg-gradient-to-r {
+  box-shadow: 0 0 18px rgb(49 133 255 / 14%);
+}
+
+#root > div > header.sticky button.bg-gradient-to-r {
+  background-image: linear-gradient(110deg, #1768db, #3185ff) !important;
+}
+
+#root > div > header.sticky button.bg-gradient-to-r:hover {
+  background-image: linear-gradient(110deg, #3185ff, #55a0ff) !important;
+}
+
+#root > div > header.sticky button.bg-\[\#0F766E\],
+[class~="bg-[#0F766E]"] {
+  background-color: #1768db !important;
+}
+
+#root > div > header.sticky button.bg-\[\#0F766E\]:hover,
+[class~="hover:bg-[#0D625C]"]:hover {
+  background-color: #3185ff !important;
+}
+
+#root > div > header.sticky button.bg-slate-800\/80 {
+  background-color: #111a2b !important;
+  border-color: #24334d !important;
+}
+
+#root > div > header.sticky button.bg-slate-800\/80 button {
+  border-radius: 0.5rem;
+}
+
+#root > div > header.sticky > div > div:first-child > div:first-child > div {
+  background: linear-gradient(145deg, #1768db, #0d1a31) !important;
+  border-color: rgb(73 151 255 / 42%) !important;
+  box-shadow: 0 0 24px rgb(49 133 255 / 20%);
+}
+
+#root > div > header.sticky > div > div:first-child > div:first-child > div svg {
+  color: #a9d0ff !important;
+}
+
+#root > div > header.sticky > div > div:first-child > div:first-child > div > span span {
+  background-color: #55a0ff !important;
+}
+
+#root > div > header.sticky > div > div:first-child > div:first-child > div > span > span:first-child {
+  background-color: #3185ff !important;
+}
+
+#root > div > header.sticky p span.text-\[\#D6A84F\] {
+  color: #8fbaff !important;
+}
+
+#root > div > header.sticky button:not(.bg-gradient-to-r):hover {
+  background-color: rgb(49 133 255 / 12%);
+}
+
+#root > div > header.sticky > div > div.flex.items-center.flex-wrap {
+  gap: 0.65rem;
+}
+
+#root > div > header + div {
+  background: rgb(10 17 31 / 86%) !important;
+  border-color: rgb(72 112 172 / 22%) !important;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+#root > div > main {
+  scrollbar-gutter: stable;
+}
+
+#root > div > main > div:first-child button {
+  background: #10192a !important;
+  border-color: #24334d !important;
+  color: #aebbd0 !important;
+}
+
+#root > div > main > div:first-child button:hover {
+  color: #e6f1ff !important;
+  border-color: #3185ff !important;
+}
+
+#root > div > main > div > div > div:first-child span.font-semibold {
+  color: #dce8f8 !important;
+}
+
+#root > div > main > div > div > div.rounded-2xl {
+  border-radius: 1.15rem;
+}
+
+#root > div > main > div > div > div.bg-\[\#14243A\] {
+  background: linear-gradient(135deg, #102343, #0b1425) !important;
+  border: 1px solid rgb(73 151 255 / 19%);
+  box-shadow: 0 10px 30px rgb(0 0 0 / 16%);
+}
+
+#root > div > main > div > div > div.bg-white {
+  background: linear-gradient(145deg, #111b2c, #0d1523) !important;
+  border-color: #22314a !important;
+  color: #dce6f4 !important;
+}
+
+#root > div > main > div > div > div.bg-white a {
+  color: #79b4ff;
+}
+
+#root > div > main > div > div > div.bg-white code {
+  color: #a9d0ff;
+}
+
+#root > div > main > div > div > div.bg-white > div.text-\[\#0F766E\] {
+  color: #79b4ff !important;
+}
+
+#root > div > main > div > div > div.bg-white > div.text-\[\#0F766E\] span {
+  color: inherit;
+}
+
+#root > div > main > div > div > div.bg-white > div.text-\[\#0F766E\] span.rounded-full {
+  background-color: rgb(49 133 255 / 16%);
+  color: #a9d0ff;
+}
+
+#root > div > main > div > div > div.bg-white .bg-slate-50 {
+  background-color: #121d30 !important;
+  border-color: #22314a !important;
+}
+
+#root > div > main > div > div > div.bg-white .bg-white {
+  background: #101a2b !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-slate-800,
+#root > div > main > div > div > div.bg-white .text-slate-900 {
+  color: #e4edf9 !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-slate-600,
+#root > div > main > div > div > div.bg-white .text-slate-700 {
+  color: #aebdd2 !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-\[\#0F766E\] {
+  color: #79b4ff !important;
+}
+
+#root > div > main > div > div > div.bg-white .bg-\[\#0F766E\] {
+  background-color: #1768db !important;
+}
+
+#root > div > main > div > div > div.bg-white .bg-slate-100 {
+  background-color: #18243a !important;
+  color: #c8d6e9 !important;
+}
+
+#root > div > main > div > div > div.bg-white .border-slate-100,
+#root > div > main > div > div > div.bg-white .border-slate-200 {
+  border-color: #263751 !important;
+}
+
+#root > div > main > div > div > div.bg-white .bg-red-50,
+#root > div > main > div > div > div.bg-white .bg-amber-50,
+#root > div > main > div > div > div.bg-white .bg-emerald-50 {
+  filter: brightness(0.78) saturate(0.92);
+}
+
+#root > div > main > div > div > div.bg-white .bg-red-50 *,
+#root > div > main > div > div > div.bg-white .bg-amber-50 *,
+#root > div > main > div > div > div.bg-white .bg-emerald-50 * {
+  filter: brightness(1.3);
+}
+
+#root > div > main > div > div > div.bg-white > div:first-child {
+  box-shadow: inset 0 -1px rgb(255 255 255 / 8%);
+}
+
+#root > div > main > div > div > div.bg-white > div:first-child.bg-\[\#0F766E\] {
+  background: linear-gradient(110deg, #075eaa, #1875e8) !important;
+}
+
+#root > div > main > div > div > div.bg-white > div:first-child.bg-\[\#A63D40\] {
+  background: linear-gradient(110deg, #8e2636, #bd344a) !important;
+}
+
+#root > div > main > div > div > div.bg-white > div:first-child.bg-\[\#D6A84F\] {
+  background: linear-gradient(110deg, #b37a16, #d49a2a) !important;
+}
+
+#root > div > main > div > div > div.bg-white > div:first-child.bg-gradient-to-r {
+  background-image: linear-gradient(110deg, #104e9d, #1768db, #3185ff) !important;
+}
+
+#root > div > main > div > div > div.bg-white .border-amber-300,
+#root > div > main > div > div > div.bg-white .border-amber-200 {
+  border-color: rgb(49 133 255 / 28%) !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-amber-900,
+#root > div > main > div > div > div.bg-white .text-amber-950 {
+  color: #dbe8fb !important;
+}
+
+#root > div > main > div > div > div.bg-white .bg-amber-50 {
+  background-color: #142037 !important;
+}
+
+#root > div > main > div > div > div.bg-white .bg-amber-50 * {
+  filter: none;
+}
+
+#root > div > main > div > div > div.bg-white .hover\:border-amber-400:hover {
+  border-color: #3185ff !important;
+}
+
+#root > div > main > div > div > div.bg-white .bg-amber-600,
+#root > div > main > div > div > div.bg-white .hover\:bg-amber-500:hover {
+  background-color: #1768db !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-amber-200 {
+  color: #c6ddff !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-amber-300 {
+  color: #a9d0ff !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-amber-600 {
+  color: #79b4ff !important;
+}
+
+#root > div > main > div > div > div.bg-white .bg-slate-800 {
+  background-color: #17243a !important;
+}
+
+#root > div > main > div > div > div.bg-white .bg-slate-800:hover {
+  background-color: #213553 !important;
+}
+
+#root > div > main > div > div > div.bg-white .bg-slate-100:hover {
+  background-color: #22314a !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-slate-400 {
+  color: #8fa0b9 !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-slate-500 {
+  color: #a0afc4 !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-slate-700 {
+  color: #c2d0e3 !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-slate-900 {
+  color: #e8f0fc !important;
+}
+
+#root > div > main > div > div > div.bg-white .bg-\[\#14243A\] {
+  background-color: #102343 !important;
+}
+
+#root > div > main > div > div > div.bg-white .text-\[\#14243A\] {
+  color: #b7d5ff !important;
+}
+
+#root > div > main > div > div > div.bg-white .border-slate-300 {
+  border-color: #30425e !important;
+}
+
+#root > div > main + div {
+  background: rgb(8 13 24 / 94%) !important;
+  border-color: #1d2b42 !important;
+  box-shadow: 0 -12px 38px rgb(0 0 0 / 26%);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+#root > div > main + div textarea,
+#root > div > main + div input,
+#root > div > main + div select {
+  background-color: #101a2b !important;
+  border-color: #2a3b57 !important;
+  color: #e6edf8 !important;
+}
+
+#root > div > main + div textarea::placeholder,
+#root > div > main + div input::placeholder {
+  color: #8596af !important;
+}
+
+#root > div > main + div textarea:focus,
+#root > div > main + div input:focus,
+#root > div > main + div select:focus {
+  border-color: #3185ff !important;
+  box-shadow: 0 0 0 3px rgb(49 133 255 / 16%);
+}
+
+#root > div > main + div > div > div.bg-amber-50\/80 {
+  background-color: #142037 !important;
+  border-color: rgb(49 133 255 / 28%) !important;
+}
+
+#root > div > main + div > div > div.bg-amber-50\/80 span {
+  color: #dce8fa !important;
+}
+
+#root > div > main + div .bg-slate-50 {
+  background-color: #111b2c !important;
+  border-color: #273751 !important;
+}
+
+#root > div > main + div .bg-slate-100 {
+  background-color: #18243a !important;
+}
+
+#root > div > main + div .border-slate-200,
+#root > div > main + div .border-slate-300 {
+  border-color: #2a3b57 !important;
+}
+
+#root > div > main + div .text-slate-800,
+#root > div > main + div .text-slate-900 {
+  color: #e3edf9 !important;
+}
+
+#root > div > main + div .text-slate-500,
+#root > div > main + div .text-slate-600 {
+  color: #a4b4ca !important;
+}
+
+#root > div > main + div .text-slate-400 {
+  color: #8b9db6 !important;
+}
+
+#root > div > main + div .text-\[\#0F766E\] {
+  color: #79b4ff !important;
+}
+
+#root > div > main + div .text-\[\#D6A84F\] {
+  color: #a9d0ff !important;
+}
+
+#root > div > main + div button:hover {
+  border-color: #3185ff;
+}
+
+#root > div > main + div button[type="submit"]:not(:disabled) {
+  background: linear-gradient(135deg, #1768db, #3185ff) !important;
+  box-shadow: 0 5px 18px rgb(23 104 219 / 30%);
+}
+
+#root > div > main + div button[type="submit"]:not(:disabled):hover {
+  background: linear-gradient(135deg, #3185ff, #55a0ff) !important;
+  box-shadow: 0 7px 22px rgb(49 133 255 / 38%);
+}
+
+#root > div > main + div button[type="submit"]:disabled {
+  background: #27344a !important;
+  color: #8797ae !important;
+}
+
+#root > div > main + div .bg-\[\#14243A\] {
+  background-color: #102343 !important;
+}
+
+#root > div > div.fixed.inset-0 > div {
+  background: #0d1523 !important;
+  border-color: #2a3b57 !important;
+  color: #dce6f4;
+  box-shadow: 0 24px 90px rgb(0 0 0 / 58%);
+}
+
+#root > div > div.fixed.inset-0 > div > div:first-child {
+  background: rgb(8 15 28 / 96%) !important;
+  border-color: #263751 !important;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+#root > div > div.fixed.inset-0 .text-slate-800,
+#root > div > div.fixed.inset-0 .text-slate-900 {
+  color: #e3edf9 !important;
+}
+
+#root > div > div.fixed.inset-0 .text-slate-700,
+#root > div > div.fixed.inset-0 .text-slate-600 {
+  color: #b2c0d3 !important;
+}
+
+#root > div > div.fixed.inset-0 .text-slate-500 {
+  color: #9aabc2 !important;
+}
+
+#root > div > div.fixed.inset-0 .bg-slate-50,
+#root > div > div.fixed.inset-0 .bg-white {
+  background-color: #121d30 !important;
+}
+
+#root > div > div.fixed.inset-0 .border-slate-200 {
+  border-color: #2a3b57 !important;
+}
+
+#root > div > div.fixed.inset-0 .text-\[\#14243A\] {
+  color: #b7d5ff !important;
+}
+
+#root > div > div.fixed.inset-0 .text-\[\#0F766E\] {
+  color: #79b4ff !important;
+}
+
+#root > div > div.fixed.inset-0 .bg-\[\#0F766E\],
+#root > div > div.fixed.inset-0 .bg-emerald-600 {
+  background-color: #1768db !important;
+}
+
+#root > div > div.fixed.inset-0 .bg-amber-50 {
+  background-color: #1c2230 !important;
+}
+
+#root > div > div.fixed.inset-0 .bg-amber-500\/10 {
+  background-color: rgb(49 133 255 / 10%) !important;
+}
+
+#root > div > div.fixed.inset-0 .border-amber-200,
+#root > div > div.fixed.inset-0 .border-amber-300 {
+  border-color: rgb(49 133 255 / 26%) !important;
+}
+
+#root > div > div.fixed.inset-0 .text-amber-900,
+#root > div > div.fixed.inset-0 .text-amber-950 {
+  color: #e0eaf8 !important;
+}
+
+#root > div > div.fixed.inset-0 .text-amber-600,
+#root > div > div.fixed.inset-0 .text-amber-700 {
+  color: #a9d0ff !important;
+}
+
+#root > div > div.fixed.inset-0 .bg-amber-600,
+#root > div > div.fixed.inset-0 .hover\:bg-amber-500:hover {
+  background-color: #1768db !important;
+}
+
+#root > div > div.fixed.inset-0 .text-amber-200 {
+  color: #c7ddff !important;
+}
+
+#root > div > div.fixed.inset-0 .text-amber-300 {
+  color: #a9d0ff !important;
+}
+
+#root > div > div.fixed.inset-0 .bg-emerald-50 {
+  background-color: #102a2b !important;
+}
+
+#root > div > div.fixed.inset-0 .bg-red-50 {
+  background-color: #321b28 !important;
+}
+
+#root > div > div.fixed.inset-0 .text-emerald-900,
+#root > div > div.fixed.inset-0 .text-red-900 {
+  color: #e5edf8 !important;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+@media (max-width: 640px) {
+  #root > div > header.sticky > div {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+  }
+
+  #root > div > main {
+    padding: 1rem;
+  }
+
+  #root > div > main > div > div > div.bg-white {
+    border-radius: 1rem;
+  }
+
+  #root > div > main + div {
+    padding: 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "operators": {
+    "tmoney": {
+      "name": "T-Money",
+      "company": "Togocom (Togo Telecom)",
+      "official_senders": ["TMoney", "T-MONEY", "TOGOCOM"],
+      "never_senders": ["numéro de mobile individuel à 8 chiffres (90xxxxxx, 91xxxxxx, 92xxxxxx, 93xxxxxx, 70xxxxxx)"],
+      "ussd_code": "*145#",
+      "customer_service": "888",
+      "typical_patterns": [
+        "Vous avez recu {montant} FCFA de {expediteur}. Nouveau solde: {solde} FCFA. Ref: {ref}.",
+        "Transfert reussi de {montant} FCFA a {destinataire}. Frais: {frais} FCFA. Solde: {solde} FCFA. Ref: {ref}.",
+        "Depot de {montant} FCFA effectue avec succes. Nouveau solde: {solde} FCFA. Ref: {ref}."
+      ],
+      "mandatory_elements": ["montant en FCFA", "référence de transaction", "mention explicite du solde ou nouveau solde"]
+    },
+    "moov_money": {
+      "name": "Moov Money",
+      "company": "Moov Africa Togo",
+      "official_senders": ["MoovMoney", "MOOV", "Moov_Africa"],
+      "never_senders": ["numéro de mobile individuel à 8 chiffres (96xxxxxx, 97xxxxxx, 98xxxxxx, 99xxxxxx)"],
+      "ussd_code": "*155#",
+      "customer_service": "8000",
+      "typical_patterns": [
+        "Transaction reussie. Vous avez recu {montant} F CFA de {expediteur} le {date}. Nouveau solde: {solde} F CFA. Id: {ref}.",
+        "Transfert de {montant} F CFA effectue a {destinataire}. Frais: {frais} F CFA. Nouveau solde: {solde} F CFA. Id: {ref}."
+      ],
+      "mandatory_elements": ["montant en FCFA ou F CFA", "Id de transaction", "Nouveau solde"]
+    }
+  },
+  "golden_rules": [
+    "Un SMS officiel émane TOUJOURS d'un identifiant texte (ex: 'TMoney' ou 'MoovMoney') et JAMAIS d'un numéro de téléphone standard (+228 9x xx xx xx ou 7x xx xx xx).",
+    "Ni Togocom ni Moov Africa ne vous demandera JAMAIS votre code secret (code PIN) ou un code de validation OTP.",
+    "Si quelqu'un prétend vous avoir envoyé de l'argent par erreur et vous demande de lui renvoyer, vérifiez d'abord votre solde réel via USSD (*145# ou *155#). N'effectuez aucun transfert sans confirmation de solde réel.",
+    "Aucun jeu concours légitime n'exige le paiement préalable de frais de dossier ou d'activation pour débloquer un lot.",
+    "Une ressemblance avec un format officiel ne prouve pas l'authenticité d'un SMS : seul le solde réel USSD fait foi."
+  ],
+  "fraud_indicators": [
+    "Expéditeur masqué sous un numéro mobile togolais classique (90, 91, 92, 93, 70, 96, 97, 98, 99)",
+    "Demande urgente de renvoi d'argent ou appel pressant ('erreur de transfert')",
+    "Absence de référence de transaction ou référence fantaisiste",
+    "Absence du nouveau solde du compte",
+    "Fautes d'orthographe ou de grammaire inhabituelles",
+    "Présence de lien web externe raccourci (bit.ly, tinyurl, sites gratuits)",
+    "Promesse de gain mirobolant (tombola, tirage, tontine rapide)",
+    "Demande de frais préalables pour débloquer de l'argent",
+    "Demande du code PIN ou code OTP"
+  ]
+}

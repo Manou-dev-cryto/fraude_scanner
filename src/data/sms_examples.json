@@ -1,0 +1,65 @@
+[
+  {
+    "id": "legit_tmoney",
+    "title": "SMS Légitime T-Money",
+    "category": "Légitime",
+    "operator": "T-Money",
+    "description": "Exemple officiel d'un virement reçu via T-Money (Togocom).",
+    "sender": "TMoney",
+    "text": "Vous avez recu 15000 FCFA de KODJO K. (90123456) le 30/10/2026 14:22. Nouveau solde: 42350 FCFA. Ref: TXN98721345. Merci d'utiliser T-Money."
+  },
+  {
+    "id": "legit_moov",
+    "title": "SMS Légitime Moov Money",
+    "category": "Légitime",
+    "operator": "Moov Money",
+    "description": "Exemple officiel d'un transfert reçu via Moov Money.",
+    "sender": "MoovMoney",
+    "text": "Transaction reussie. Vous avez recu 8000 F CFA de ABLA M. le 31/10/2026 10:15. Nouveau solde: 12400 F CFA. Id: MOOV-8849201. Pour verifier votre solde tapez *155#."
+  },
+  {
+    "id": "fraud_fake_deposit",
+    "title": "Faux dépôt avec renvoi d'argent (Arnaque Lomé)",
+    "category": "Fraude probable",
+    "operator": "T-Money (Faux)",
+    "description": "SMS envoyé depuis un numéro perso 8 chiffres prétendant un dépôt par erreur et réclamant un renvoi.",
+    "sender": "+228 92 45 67 89",
+    "text": "Depot de 25.000 FCFA effectue avec succes sur votre numero. Solde actuel: 35.000 FCFA. \n\nPardonnez mon frere j'ai envoye l'argent des medicaments de ma mere par erreur sur votre numero, s'il vous plait renvoyez-moi les 25000 sur le 92456789 vite !"
+  },
+  {
+    "id": "fraud_tombola",
+    "title": "Faux concours / Tombola Moov",
+    "category": "Fraude probable",
+    "operator": "Moov Money (Faux)",
+    "description": "Fausse promesse de gain de 500 000 FCFA avec demande de paiement de frais de dossier.",
+    "sender": "+228 97 88 12 34",
+    "text": "FELICITATIONS !! Votre numero a ete tire au sort lors de la grande tombola Moov Africa Togo. Vous remportez la somme de 500 000 FCFA. Pour retirer votre gain a l'agence centrale, contactez d'urgence le Responsable au 97881234 et versez les frais d'enregistrement de 15 000 FCFA."
+  },
+  {
+    "id": "fraud_tontine",
+    "title": "Fausse tontine en ligne 'Flash'",
+    "category": "Fraude probable",
+    "operator": "Inconnu",
+    "description": "Promesse irréaliste de multiplier une mise sous 24h via lien suspect.",
+    "sender": "+228 90 77 00 11",
+    "text": "Opportunite speciale Lomé ! Adherez a la Tontine Solidaire Express : misez 10.000 FCFA par TMoney aujourd'hui et recevez 50.000 FCFA en 24h sans parrainage. Places limitees ! Cliquez ici : http://tontine-rapide-tg.xyz/rejoindre"
+  },
+  {
+    "id": "fraud_pin_phishing",
+    "title": "Hameçonnage code PIN / Blocage de compte",
+    "category": "Fraude probable",
+    "operator": "Togocom (Faux)",
+    "description": "Faux message d'alerte sécurité demandant le code secret de l'utilisateur.",
+    "sender": "+228 91 00 22 33",
+    "text": "AVIS TOGOCOM SECURITE : Votre compte T-Money va etre suspendu d'ici 2 heures suite a une tentative de piratage. Pour reactiver vos services, repondez a ce message en indiquant votre code PIN secret a 4 chiffres."
+  },
+  {
+    "id": "incomplete_sms",
+    "title": "SMS incomplet / ambigu",
+    "category": "Analyse impossible / incomplète",
+    "operator": "Inconnu",
+    "description": "Message tronqué sans expéditeur clair ni référence ni solde.",
+    "sender": "Inconnu",
+    "text": "Votre transfert a ete effectue. Montant 5000"
+  }
+]
