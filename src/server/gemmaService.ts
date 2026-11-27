@@ -21,6 +21,12 @@ if (apiKey) {
   });
 }
 
+function logModelFallback(context: string, error: unknown): void {
+  console.error(context, {
+    errorName: error instanceof Error ? error.name : 'UnknownError',
+  });
+}
+
 export interface ScanRequest {
   text?: string;
   sender?: string;
@@ -233,7 +239,7 @@ Réponds STRICTEMENT sous format JSON.
       language: lang,
     };
   } catch (err: any) {
-    console.error('Gemma scan error, using deterministic engine fallback:', err);
+    logModelFallback('Gemma scan error; using deterministic engine fallback', err);
     return buildDeterministicFallback(rawText, rawSender, deterministic, lang);
   }
 }
@@ -500,7 +506,7 @@ Retourne un JSON structuré avec :
         });
         planData = JSON.parse(response.text || '{}');
       } catch (e) {
-        console.error('Plan generation fallback:', e);
+        logModelFallback('Plan generation fallback', e);
       }
     }
 
@@ -569,7 +575,7 @@ Format JSON requis :
         });
         quizData = JSON.parse(response.text || '{}');
       } catch (e) {
-        console.error('Quiz generation fallback:', e);
+        logModelFallback('Quiz generation fallback', e);
       }
     }
 
@@ -615,7 +621,7 @@ Format JSON :
         });
         summaryData = JSON.parse(response.text || '{}');
       } catch (e) {
-        console.error('Summary generation fallback:', e);
+        logModelFallback('Summary generation fallback', e);
       }
     }
 

@@ -14,6 +14,7 @@ import {
   FileUp,
   FileText
 } from 'lucide-react';
+import { VERCEL_UPLOAD_LIMIT_BYTES } from '../uploadLimits.ts';
 
 interface ChatInputProps {
   onSend: (data: { text: string; sender?: string; imageBase64?: string; mimeType?: string }) => void;
@@ -41,6 +42,7 @@ export const ChatInput: React.FC<ChatInputProps> = ({
   const [showSenderField, setShowSenderField] = useState(false);
   const [imagePreview, setImagePreview] = useState<string | null>(null);
   const [imageMime, setImageMime] = useState<string>('image/jpeg');
+  const [imageError, setImageError] = useState('');
   const [showSlashMenu, setShowSlashMenu] = useState(false);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -82,6 +84,13 @@ export const ChatInput: React.FC<ChatInputProps> = ({
       return;
     }
 
+    if (import.meta.env.PROD && file.size > VERCEL_UPLOAD_LIMIT_BYTES) {
+      setImageError('La capture dépasse la limite autorisée de 3 MiB en production.');
+      e.target.value = '';
+      return;
+    }
+
+    setImageError('');
     setImageMime(file.type);
     const reader = new FileReader();
     reader.onload = () => {
@@ -98,6 +107,7 @@ export const ChatInput: React.FC<ChatInputProps> = ({
 
   const handleRemoveImage = () => {
     setImagePreview(null);
+    setImageError('');
     if (fileInputRef.current) {
       fileInputRef.current.value = '';
     }
@@ -266,6 +276,11 @@ export const ChatInput: React.FC<ChatInputProps> = ({
               Capture prête pour analyse OCR
             </div>
           </div>
+        )}
+        {imageError && (
+          <p role="alert" className="text-xs font-medium text-red-600">
+            {imageError}
+          </p>
         )}
 
         {/* Input & Action Bar */}

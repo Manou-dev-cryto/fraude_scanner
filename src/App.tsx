@@ -9,6 +9,7 @@ import { ScanResultCard } from './components/ScanResultCard.tsx';
 import { LearningCard } from './components/LearningCard.tsx';
 import { ChatInput } from './components/ChatInput.tsx';
 import { HelpModal } from './components/HelpModal.tsx';
+import { LOCAL_UPLOAD_LIMIT_BYTES, VERCEL_UPLOAD_LIMIT_BYTES } from './uploadLimits.ts';
 import {
   ChatMessage,
   Language,
@@ -51,12 +52,16 @@ export default function App() {
   }, []);
 
   const handleUploadLearningFile = async (file: File) => {
-    if (file.size > 15 * 1024 * 1024) {
+    const uploadLimitBytes = import.meta.env.DEV
+      ? LOCAL_UPLOAD_LIMIT_BYTES
+      : VERCEL_UPLOAD_LIMIT_BYTES;
+    if (file.size > uploadLimitBytes) {
+      const uploadLimitMiB = uploadLimitBytes / (1024 * 1024);
       setMessages((prev) => [...prev, {
         id: `upload-err-${Date.now()}`,
         sender: 'bot',
         timestamp: new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }),
-        text: 'Le fichier dépasse la limite de 15 Mo.',
+        text: `Le fichier dépasse la limite autorisée de ${uploadLimitMiB} MiB${import.meta.env.DEV ? ' en local' : ' en production'}.`,
       }]);
       return;
     }
